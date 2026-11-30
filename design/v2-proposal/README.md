@@ -49,9 +49,9 @@ Multi-station synchronization, the part that sounds most exotic, is the *least* 
 
 ## How to engage with this proposal
 
-This is a PR so it can be reviewed line by line. Comment on the specific claim you disagree with. Where a section proposes a decision, it names the alternatives considered and the criteria, so the fastest way to change the proposal is to attack the criteria.
+Comment on the specific claim you disagree with. Where a section proposes a decision, it names the alternatives considered and the criteria, so the fastest way to change the proposal is to attack the criteria. Implementation detail belongs on the issue that carries it.
 
-Each phase in [09-roadmap.md](09-roadmap.md) is decomposed into GitHub issues: the decomposition and its tools live in [roadmap/](roadmap/README.md), the generated view is [12-work-breakdown.md](12-work-breakdown.md), and every chapter ends with an "Implementation issues" appendix naming the issues that cite it. This folder remains the single description of the plan; the issues are the source of truth for status and detail.
+The work is tracked on the project board [v2.0 Collaborative Musical Instrument](https://github.com/orgs/xjmusic/projects/7), under the umbrella issue [#480](https://github.com/xjmusic/xjmusic/issues/480). Each phase in [09-roadmap.md](09-roadmap.md) is decomposed into GitHub issues: the decomposition and its tools live in [roadmap/](roadmap/README.md), the generated view is [12-work-breakdown.md](12-work-breakdown.md), and every chapter ends with an "Implementation issues" appendix naming the issues that cite it. This folder remains the single description of the plan; the issues are the source of truth for status and detail.
 
 ## Provenance
 
