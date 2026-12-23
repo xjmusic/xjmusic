@@ -52,7 +52,7 @@ Everything, in full: **[PRIVACY.md](PRIVACY.md)**.
 - **A Rust workstation on a station runtime** that also runs headless, in a venue rack or in CI: real-time DSP, Link, MIDI and OSC mapping, capture and replay.
 - **The Commons.** Versioned, content-addressed, signed packs, a static registry with no server to run, and a lint that understands music.
 - **Sessions.** An open protocol for a venue network, in which one station conducts a harmonic timeline published bars ahead of the beat and every other station crafts its own layers against it.
-- **Designed in the open, down to the acceptance criteria.** Read [the V2 proposal](design/v2-proposal/README.md), browse [the roadmap](https://github.com/xjmusic/xjmusic/issues/480), which indexes every phase, epic, and task, pick an issue, and build it with us. Log your hours against your pull request; if it merges, each hour earns one point of equity in XJ music, as [described below](#earning-equity-in-xj-music).
+- **Designed in the open, down to the acceptance criteria.** Read [the V2 proposal](design/v2-proposal/README.md), browse [the roadmap](https://github.com/xjmusic/xjmusic/issues/480), which indexes every phase, epic, and task, pick an issue, and build it with us. Log your hours against your pull request in [the public equity ledger](https://github.com/xjmusic/equity); if it merges, each hour earns one point of equity in XJ music, as [described below](#earning-equity-in-xj-music).
 
 The 1.9 workstation stays the editor of record until the new editors reach parity, and moves to maintenance once Engine 2.0 ships. Nothing you make today is left behind: both read and write the same project files.
 
@@ -99,7 +99,11 @@ This document also includes guidelines for reporting bugs.
 
 ### Earning Equity in XJ music
 
-All contributors to XJ music, including the founder, director of engineering, and lead developer Charney Kaye, earn equity in the company based on the following formula: 1 hour of labor = 1 point of equity. Developers report all hours against specific Pull Requests. If you would like to contribute to the XJ music codebase and earn equity in the company, prepare your code in a Pull Request and [contact us](https://xjmusic.com/contact-us/) with a log of your hours corresponding to that work. If we accept and merge your pull request into the main branch, we'll sign a contract guaranteeing your share of future revenue.
+All contributors to XJ music, including the founder, director of engineering, and lead developer Charney Kaye, earn equity in the company based on the following formula: 1 hour of labor = 1 point of equity. Developers report all hours against specific Pull Requests.
+
+The equity table is public and kept as its own repository, [xjmusic/equity](https://github.com/xjmusic/equity): every contributor's hours, the schedules that say what an hour earns under each arrangement, and the share each row comes to, recomputed each time hours are logged. Hours recorded there are never edited or removed; a mistake is corrected by a new entry.
+
+If you would like to contribute to the XJ music codebase and earn equity in the company, prepare your code in a Pull Request here, then [log the hours it took](https://github.com/xjmusic/equity/blob/main/CONTRIBUTING.md) in a pull request against that ledger, linking the work. [Contact us](https://xjmusic.com/contact-us/) first if you would like to talk it through. If we accept and merge your pull request into the main branch, we'll sign a contract guaranteeing your share of future revenue.
 
 
 ## Documentation
